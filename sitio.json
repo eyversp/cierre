@@ -1,0 +1,718 @@
+{
+ "name": "Cierre",
+ "repo": "cierre",
+ "kind": "desktop",
+ "platform": "Windows",
+ "tagline": {
+  "en": "Close the day knowing it adds up.",
+  "es": "Cierra el día sabiendo que cuadra."
+ },
+ "subtitle": {
+  "en": "Cierre is a free Windows app to reconcile your cash register: opening float, entries and exits by method, a banknote and coin count, and the difference at closing. It works offline and keeps your data on your PC.",
+  "es": "Cierre es una app gratuita para Windows para cuadrar la caja: base de apertura, entradas y salidas por método, conteo de billetes y monedas y la diferencia al cerrar. Funciona sin conexión y tus datos se quedan en tu equipo."
+ },
+ "description": {
+  "en": "Cierre is a free, open source Windows app for daily cash reconciliation: movements by payment method, banknote count, closing with surplus or shortage, receivables and payables. Offline, no account.",
+  "es": "Cierre es una app gratuita y de código abierto para Windows para el cuadre diario de caja: movimientos por método de pago, conteo de billetes, cierre con sobrante o faltante, cuentas por cobrar y por pagar. Sin conexión y sin cuenta."
+ },
+ "hero_note": {
+  "en": "Free · open source · works offline",
+  "es": "Gratis · código abierto · funciona sin conexión"
+ },
+ "accent": {
+  "light": "#15703a",
+  "dark": "#4ade80"
+ },
+ "icon": "assets/icon.png",
+ "og_font": "../_comun/fuentes/Inter-SemiBold.ttf",
+ "screens": {
+  "caja": {
+   "light": {
+    "en": "assets/web/caja-claro-en.png",
+    "es": "assets/web/caja-claro-es.png"
+   },
+   "dark": {
+    "en": "assets/web/caja-oscuro-en.png",
+    "es": "assets/web/caja-oscuro-es.png"
+   },
+   "alt": {
+    "en": "Cierre register view with opening float, quick entry, totals by method and movements of the day",
+    "es": "Vista Caja de Cierre con la base de apertura, el registro rápido, los totales por método y los movimientos del día"
+   }
+  },
+  "cuentas": {
+   "light": {
+    "en": "assets/web/cuentas-claro-en.png",
+    "es": "assets/web/cuentas-claro-es.png"
+   },
+   "dark": {
+    "en": "assets/web/cuentas-oscuro-en.png",
+    "es": "assets/web/cuentas-oscuro-es.png"
+   },
+   "alt": {
+    "en": "Cierre receivables and payables with due dates and partial payments",
+    "es": "Cuentas por cobrar y por pagar de Cierre con vencimientos y abonos"
+   }
+  },
+  "cierre": {
+   "light": {
+    "en": "assets/web/cierre-claro-en.png",
+    "es": "assets/web/cierre-claro-es.png"
+   },
+   "dark": {
+    "en": "assets/web/cierre-oscuro-en.png",
+    "es": "assets/web/cierre-oscuro-es.png"
+   },
+   "alt": {
+    "en": "Cierre banknote and coin count next to the closing summary with the difference",
+    "es": "Conteo de billetes y monedas de Cierre junto al resumen del cierre con la diferencia"
+   }
+  },
+  "analisis": {
+   "light": {
+    "en": "assets/web/analisis-claro-en.png",
+    "es": "assets/web/analisis-claro-es.png"
+   },
+   "dark": {
+    "en": "assets/web/analisis-oscuro-en.png",
+    "es": "assets/web/analisis-oscuro-es.png"
+   },
+   "alt": {
+    "en": "Cierre analysis with budget versus actual and the seven-day cash flow",
+    "es": "Análisis de Cierre con presupuesto frente a gasto real y flujo de caja a siete días"
+   }
+  }
+ },
+ "hero_screen": "caja",
+ "stats": [
+  {
+   "value": {
+    "en": "Offline",
+    "es": "Sin conexión"
+   },
+   "label": {
+    "en": "Your data stays on your PC",
+    "es": "Tus datos se quedan en tu equipo"
+   }
+  },
+  {
+   "value": {
+    "en": "No account",
+    "es": "Sin cuenta"
+   },
+   "label": {
+    "en": "No sign-up, no cloud",
+    "es": "Sin registro y sin nube"
+   }
+  },
+  {
+   "value": {
+    "en": "CSV + JSON",
+    "es": "CSV + JSON"
+   },
+   "label": {
+    "en": "Import, export and back up",
+    "es": "Importa, exporta y respalda"
+   }
+  },
+  {
+   "value": {
+    "en": "Free · MIT",
+    "es": "Gratis · MIT"
+   },
+   "label": {
+    "en": "Open source on GitHub",
+    "es": "Código abierto en GitHub"
+   }
+  }
+ ],
+ "features_title": {
+  "en": "Everything to close the drawer without guessing.",
+  "es": "Todo para cerrar la caja sin adivinar."
+ },
+ "features": [
+  {
+   "icon": "coins",
+   "title": {
+    "en": "Opening float",
+    "es": "Base de apertura"
+   },
+   "text": {
+    "en": "Set the cash you start the day with. Expected cash is the float plus cash in minus cash out.",
+    "es": "Define el efectivo con el que empiezas el día. El efectivo esperado es la base más las entradas menos las salidas en efectivo."
+   }
+  },
+  {
+   "icon": "receipt",
+   "title": {
+    "en": "Entries and exits by method",
+    "es": "Entradas y salidas por método"
+   },
+   "text": {
+    "en": "Record cash, card, transfer or other, with category and concept. Card and transfers are not counted as cash in the drawer.",
+    "es": "Registra efectivo, tarjeta, transferencia u otro, con categoría y concepto. Tarjeta y transferencias no cuentan como efectivo en el cajón."
+   }
+  },
+  {
+   "icon": "check",
+   "title": {
+    "en": "Banknote and coin count",
+    "es": "Conteo de billetes y monedas"
+   },
+   "text": {
+    "en": "Count the drawer by denomination. The set of banknotes follows the currency you choose.",
+    "es": "Cuenta el cajón por denominación. El juego de billetes sigue la moneda que elijas."
+   }
+  },
+  {
+   "icon": "shield",
+   "title": {
+    "en": "Closing with a difference",
+    "es": "Cierre con diferencia"
+   },
+   "text": {
+    "en": "Counted minus expected: a positive number is a surplus, a negative one a shortage. A closed day is locked.",
+    "es": "Contado menos esperado: positivo es sobrante, negativo es faltante. Un día cerrado queda bloqueado."
+   }
+  },
+  {
+   "icon": "clock",
+   "title": {
+    "en": "History of closings",
+    "es": "Historial de cierres"
+   },
+   "text": {
+    "en": "Review every closing and reopen a day from the history if you need to fix it.",
+    "es": "Revisa cada cierre y reabre un día desde el historial si necesitas corregirlo."
+   }
+  },
+  {
+   "icon": "users",
+   "title": {
+    "en": "Receivables and payables",
+    "es": "Cuentas por cobrar y por pagar"
+   },
+   "text": {
+    "en": "Track what customers owe you and what you owe, with due dates and partial payments.",
+    "es": "Lleva lo que te deben y lo que debes, con vencimientos y abonos parciales."
+   }
+  },
+  {
+   "icon": "chart",
+   "title": {
+    "en": "Budget and cash flow",
+    "es": "Presupuesto y flujo de caja"
+   },
+   "text": {
+    "en": "Compare each category with its monthly budget and see the next seven days of cash flow.",
+    "es": "Compara cada categoría con su presupuesto mensual y mira el flujo de caja de los próximos siete días."
+   }
+  },
+  {
+   "icon": "table",
+   "title": {
+    "en": "CSV for Excel",
+    "es": "CSV para Excel"
+   },
+   "text": {
+    "en": "Export and import movements, accounts and closings as CSV. Drop a .csv on the window to import movements.",
+    "es": "Exporta e importa movimientos, cuentas y cierres en CSV. Suelta un .csv en la ventana para importar movimientos."
+   }
+  },
+  {
+   "icon": "globe",
+   "title": {
+    "en": "Your currency and language",
+    "es": "Tu moneda y tu idioma"
+   },
+   "text": {
+    "en": "COP, USD, EUR or MXN. English and Spanish. Light and dark themes.",
+    "es": "COP, USD, EUR o MXN. Español e inglés. Tema claro y oscuro."
+   }
+  }
+ ],
+ "showcase_title": {
+  "en": "Built around one number: the difference.",
+  "es": "Pensada para una cifra: la diferencia."
+ },
+ "showcase": [
+  {
+   "screen": "caja",
+   "kicker": {
+    "en": "Register",
+    "es": "Caja"
+   },
+   "title": {
+    "en": "Record the day as it happens",
+    "es": "Registra el día mientras ocurre"
+   },
+   "text": {
+    "en": "Quick entry for every sale or expense, with the totals by method always in view.",
+    "es": "Registro rápido de cada venta o gasto, con los totales por método siempre a la vista."
+   },
+   "points": [
+    {
+     "en": "Opening float and cash expected",
+     "es": "Base de apertura y efectivo esperado"
+    },
+    {
+     "en": "Totals by cash, card and transfer",
+     "es": "Totales por efectivo, tarjeta y transferencia"
+    },
+    {
+     "en": "Movements of the day, with delete",
+     "es": "Movimientos del día, con opción de borrar"
+    }
+   ]
+  },
+  {
+   "screen": "cierre",
+   "kicker": {
+    "en": "Count and close",
+    "es": "Conteo y cierre"
+   },
+   "title": {
+    "en": "Count the drawer, close the day",
+    "es": "Cuenta el cajón, cierra el día"
+   },
+   "text": {
+    "en": "Enter how many banknotes and coins you have and the app shows the difference before you close.",
+    "es": "Escribe cuántos billetes y monedas tienes y la app muestra la diferencia antes de cerrar."
+   },
+   "points": [
+    {
+     "en": "Count by denomination",
+     "es": "Conteo por denominación"
+    },
+    {
+     "en": "Balanced, surplus or shortage",
+     "es": "Cuadrado, sobrante o faltante"
+    },
+    {
+     "en": "Optional note on the closing",
+     "es": "Nota opcional en el cierre"
+    }
+   ]
+  },
+  {
+   "screen": "cuentas",
+   "kicker": {
+    "en": "Accounts",
+    "es": "Cuentas"
+   },
+   "title": {
+    "en": "Know who owes you and whom you owe",
+    "es": "Sabe quién te debe y a quién debes"
+   },
+   "text": {
+    "en": "Receivables and payables with due dates, and a payment button for partial payments.",
+    "es": "Cuentas por cobrar y por pagar con vencimientos y un botón para abonar."
+   },
+   "points": [
+    {
+     "en": "Overdue and due-soon badges",
+     "es": "Etiquetas de vencida y por vencer"
+    },
+    {
+     "en": "Partial payments",
+     "es": "Abonos parciales"
+    },
+    {
+     "en": "Totals receivable and payable",
+     "es": "Totales por cobrar y por pagar"
+    }
+   ]
+  },
+  {
+   "screen": "analisis",
+   "kicker": {
+    "en": "Analysis",
+    "es": "Análisis"
+   },
+   "title": {
+    "en": "See the month and the next week",
+    "es": "Mira el mes y la próxima semana"
+   },
+   "text": {
+    "en": "Spending against budget by category and a seven-day cash-flow forecast from your accounts.",
+    "es": "Gasto frente al presupuesto por categoría y un flujo de caja a siete días a partir de tus cuentas."
+   },
+   "points": [
+    {
+     "en": "Budget versus actual",
+     "es": "Presupuesto frente a real"
+    },
+    {
+     "en": "Seven-day cash flow",
+     "es": "Flujo de caja a siete días"
+    },
+    {
+     "en": "Upcoming due dates",
+     "es": "Próximos vencimientos"
+    }
+   ]
+  }
+ ],
+ "how": {
+  "title": {
+   "en": "Up and running in three steps.",
+   "es": "En marcha en tres pasos."
+  },
+  "steps": [
+   {
+    "title": {
+     "en": "Download",
+     "es": "Descarga"
+    },
+    "text": {
+     "en": "Get the zip from the latest release on GitHub.",
+     "es": "Baja el zip de la última versión en GitHub."
+    }
+   },
+   {
+    "title": {
+     "en": "Unzip and run",
+     "es": "Descomprime y abre"
+    },
+    "text": {
+     "en": "No installer. Open cierre.exe.",
+     "es": "Sin instalador. Abre cierre.exe."
+    }
+   },
+   {
+    "title": {
+     "en": "Open the day",
+     "es": "Abre el día"
+    },
+    "text": {
+     "en": "Set your opening float, record the movements and count the drawer at the end.",
+     "es": "Define tu base de apertura, registra los movimientos y cuenta el cajón al final."
+    }
+   }
+  ]
+ },
+ "why": {
+  "intro": {
+   "en": "Cierre does one job: reconcile the drawer. Here is how it compares with Square, a cash-management feature of a point of sale, and with Alegra POS, a Latin American POS with shift closing.",
+   "es": "Cierre hace una sola cosa: cuadrar el cajón. Así se compara con Square, que ofrece gestión de efectivo dentro de un punto de venta, y con Alegra POS, un POS latinoamericano con cierre de turno."
+  },
+  "columns": [
+   {
+    "en": "Square",
+    "es": "Square"
+   },
+   {
+    "en": "Alegra POS",
+    "es": "Alegra POS"
+   }
+  ],
+  "rows": [
+   {
+    "feature": {
+     "en": "Cash drawer count and closing",
+     "es": "Conteo y cierre del cajón"
+    },
+    "values": [
+     true,
+     {
+      "state": "partial",
+      "text": {
+       "en": "Needs the Cash Management add-on",
+       "es": "Necesita el complemento Cash Management"
+      }
+     },
+     {
+      "state": "partial",
+      "text": {
+       "en": "Shift closing, activated in settings",
+       "es": "Cierre de turno, se activa en la configuración"
+      }
+     }
+    ],
+    "source": {
+     "label": "Square Help Center",
+     "url": "https://squareup.com/help/us/en/article/8344-start-and-end-a-cash-drawer-session"
+    }
+   },
+   {
+    "feature": {
+     "en": "Price",
+     "es": "Precio"
+    },
+    "values": [
+     {
+      "state": true,
+      "text": {
+       "en": "Free",
+       "es": "Gratis"
+      }
+     },
+     {
+      "state": "partial",
+      "text": {
+       "en": "Add-on for cash management",
+       "es": "Complemento para la gestión de efectivo"
+      }
+     },
+     {
+      "state": "partial",
+      "text": {
+       "en": "Paid plans from MXN 199 per month in Mexico, 15-day trial",
+       "es": "Planes de pago desde 199 MXN al mes en México, prueba de 15 días"
+      }
+     }
+    ],
+    "source": {
+     "label": "Alegra blog (Mexico)",
+     "url": "https://blog.alegra.com/mexico/sistema-pos-mexico/"
+    }
+   },
+   {
+    "feature": {
+     "en": "Works offline",
+     "es": "Funciona sin conexión"
+    },
+    "values": [
+     true,
+     {
+      "state": "partial",
+      "text": {
+       "en": "Cloud-based POS",
+       "es": "POS en la nube"
+      }
+     },
+     {
+      "state": "partial",
+      "text": {
+       "en": "Cloud-based POS",
+       "es": "POS en la nube"
+      }
+     }
+    ]
+   },
+   {
+    "feature": {
+     "en": "Your data stays on your PC",
+     "es": "Tus datos se quedan en tu equipo"
+    },
+    "values": [
+     true,
+     {
+      "state": false,
+      "text": {
+       "en": "In their cloud",
+       "es": "En su nube"
+      }
+     },
+     {
+      "state": false,
+      "text": {
+       "en": "In their cloud",
+       "es": "En su nube"
+      }
+     }
+    ]
+   }
+  ],
+  "note": {
+   "en": "Cierre does not issue electronic invoices and does not replace accounting software; it only reconciles the cash register. Data on other products comes from the linked sources and may change; check the current plans before deciding.",
+   "es": "Cierre no emite facturas electrónicas ni sustituye a un software contable: solo cuadra la caja. Los datos de otros productos vienen de las fuentes enlazadas y pueden cambiar; revisa los planes vigentes antes de decidir."
+  }
+ },
+ "privacy": {
+  "title": {
+   "en": "Your cash records never leave your computer.",
+   "es": "Tus registros de caja no salen de tu equipo."
+  },
+  "text": {
+   "en": "Cierre does not connect to the internet. There is no server and no account, just a file in your user folder.",
+   "es": "Cierre no se conecta a internet. No hay servidor ni cuenta, solo un archivo en tu carpeta de usuario."
+  },
+  "points": [
+   {
+    "icon": "lock",
+    "title": {
+     "en": "One local file",
+     "es": "Un archivo local"
+    },
+    "text": {
+     "en": "Everything is saved in %APPDATA%\\cierre\\datos.json.",
+     "es": "Todo se guarda en %APPDATA%\\cierre\\datos.json."
+    }
+   },
+   {
+    "icon": "database",
+    "title": {
+     "en": "Backups you control",
+     "es": "Copias que controlas"
+    },
+    "text": {
+     "en": "Export a JSON backup or CSV files whenever you like; restoring asks for confirmation.",
+     "es": "Exporta una copia JSON o archivos CSV cuando quieras; restaurar pide confirmación."
+    }
+   },
+   {
+    "icon": "code",
+    "title": {
+     "en": "Open source",
+     "es": "Código abierto"
+    },
+    "text": {
+     "en": "MIT license. Read the code on GitHub or build it yourself with Rust.",
+     "es": "Licencia MIT. Lee el código en GitHub o compílalo tú con Rust."
+    }
+   }
+  ]
+ },
+ "requirements": {
+  "title": {
+   "en": "Light on requirements.",
+   "es": "Pide muy poco."
+  },
+  "text": {
+   "en": "A single executable, no runtime to install.",
+   "es": "Un solo ejecutable, sin nada más que instalar."
+  },
+  "items": [
+   {
+    "label": {
+     "en": "System",
+     "es": "Sistema"
+    },
+    "text": {
+     "en": "Windows 10 or 11, 64-bit",
+     "es": "Windows 10 u 11, 64 bits"
+    }
+   },
+   {
+    "label": {
+     "en": "Install",
+     "es": "Instalación"
+    },
+    "text": {
+     "en": "None: unzip and run cierre.exe",
+     "es": "Ninguna: descomprime y abre cierre.exe"
+    }
+   },
+   {
+    "label": {
+     "en": "Window",
+     "es": "Ventana"
+    },
+    "text": {
+     "en": "Resizable, from 560 × 420 px",
+     "es": "Redimensionable, desde 560 × 420 px"
+    }
+   },
+   {
+    "label": {
+     "en": "From source",
+     "es": "Desde el código"
+    },
+    "text": {
+     "en": "Rust stable and cargo build --release",
+     "es": "Rust estable y cargo build --release"
+    }
+   }
+  ]
+ },
+ "faq": [
+  {
+   "q": {
+    "en": "Does it issue invoices or replace my POS?",
+    "es": "¿Emite facturas o reemplaza mi punto de venta?"
+   },
+   "a": {
+    "en": "No. Cierre reconciles the cash register. It does not issue invoices or electronic invoices, it is not a point of sale and it does not replace accounting software.",
+    "es": "No. Cierre cuadra la caja. No emite facturas ni facturas electrónicas, no es un punto de venta ni sustituye a un software contable."
+   }
+  },
+  {
+   "q": {
+    "en": "How is the difference calculated?",
+    "es": "¿Cómo se calcula la diferencia?"
+   },
+   "a": {
+    "en": "Expected cash is the opening float plus cash in minus cash out. The difference is the counted cash minus the expected cash. Card and transfers are not in the drawer.",
+    "es": "El efectivo esperado es la base de apertura más las entradas menos las salidas en efectivo. La diferencia es el efectivo contado menos el esperado. Tarjeta y transferencias no están en el cajón."
+   }
+  },
+  {
+   "q": {
+    "en": "Can I fix a closed day?",
+    "es": "¿Puedo corregir un día cerrado?"
+   },
+   "a": {
+    "en": "A closed day is locked, but you can reopen it from the history.",
+    "es": "Un día cerrado queda bloqueado, pero puedes reabrirlo desde el historial."
+   }
+  },
+  {
+   "q": {
+    "en": "Is it really free?",
+    "es": "¿Es gratis de verdad?"
+   },
+   "a": {
+    "en": "Yes. It is open source under the MIT license, with no ads and no paid tier.",
+    "es": "Sí. Es de código abierto con licencia MIT, sin anuncios ni plan de pago."
+   }
+  },
+  {
+   "q": {
+    "en": "Where is my data stored?",
+    "es": "¿Dónde se guardan mis datos?"
+   },
+   "a": {
+    "en": "In %APPDATA%\\cierre\\datos.json on your computer. Use Settings to export a JSON backup whenever you like.",
+    "es": "En %APPDATA%\\cierre\\datos.json, en tu equipo. Desde Ajustes puedes exportar una copia en JSON cuando quieras."
+   }
+  },
+  {
+   "q": {
+    "en": "Can I use another currency?",
+    "es": "¿Puedo usar otra moneda?"
+   },
+   "a": {
+    "en": "Yes. Choose COP, USD, EUR or MXN in Settings. Changing it only changes how amounts are shown and typed; it does not convert them.",
+    "es": "Sí. Elige COP, USD, EUR o MXN en Ajustes. Cambiarla solo cambia cómo se muestran y se escriben los importes; no los convierte."
+   }
+  },
+  {
+   "q": {
+    "en": "Windows warns about an unknown publisher. Is that normal?",
+    "es": "Windows avisa de un editor desconocido. ¿Es normal?"
+   },
+   "a": {
+    "en": "The executable is not code-signed, so SmartScreen may show a warning. The source is public, and you can build the same program yourself with cargo.",
+    "es": "El ejecutable no está firmado, así que SmartScreen puede mostrar un aviso. El código es público y puedes compilar el mismo programa tú mismo con cargo."
+   }
+  },
+  {
+   "q": {
+    "en": "Does it run on macOS or Linux?",
+    "es": "¿Funciona en macOS o Linux?"
+   },
+   "a": {
+    "en": "Releases are built for Windows only. The code is cross-platform Rust, but other systems are untested.",
+    "es": "Las versiones se compilan solo para Windows. El código es Rust multiplataforma, pero otros sistemas no se han probado."
+   }
+  }
+ ],
+ "cta": {
+  "title": {
+   "en": "Close the day with confidence.",
+   "es": "Cierra el día con confianza."
+  },
+  "text": {
+   "en": "Download the zip, run it and record your first movement.",
+   "es": "Descarga el zip, ábrelo y registra tu primer movimiento."
+  }
+ },
+ "links": {
+  "repo": "https://github.com/eyversp/cierre",
+  "readme": "https://github.com/eyversp/cierre#readme",
+  "readme_es": "https://github.com/eyversp/cierre/blob/main/README-ES.md",
+  "releases": "https://github.com/eyversp/cierre/releases",
+  "license": "https://github.com/eyversp/cierre/blob/main/LICENSE"
+ }
+}
